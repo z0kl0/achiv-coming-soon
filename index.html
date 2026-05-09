@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACHIV - Coming Soon</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="layout-wrapper">
+    <section class="content-container">
+      
+      <svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" id="Layer_2" viewBox="0 0 482.52 101.27">
+        <g id="Layer_1-2">
+        <path d="m58.18 64.3-7.34-23.52c-1.63-5.03-3.81-13.73-3.81-13.73h-.27s-2.31 8.7-3.94 13.73L35.34 64.3l-5.57 17.26L24.2 99.1H0L34.94 1.9h24.74l35.07 97.19H69.47l-5.71-17.54-5.57-17.26ZM106.94 50.84C106.94 21.89 125.83 0 154.78 0c11.28 0 20.8 3.26 27.73 8.56 8.43 6.39 13.32 15.9 14.54 26.78h-24.06c-1.22-8.7-8.02-15.36-18.35-15.36-15.77 0-23.25 13.19-23.25 30.86s8.97 30.72 23.38 30.72c10.74 0 17.81-6.8 18.89-16.18h24.06c-.68 9.65-5.03 18.49-11.69 24.88-7.48 7.2-17.4 11.01-31.13 11.01-28.55 0-47.99-21.34-47.99-50.43ZM226.69 1.9h24.06v36.84h34.12V1.9h24.06v97.19h-24.06V58.58h-34.12v40.51h-24.06zM342.78 1.9h24.06v97.19h-24.06zM393.61 1.9h25.01l15.22 50.98c2.17 7.34 4.49 17.13 4.49 17.13h.27s2.45-9.92 4.49-17.13L458.18 1.9h24.33l-31.94 97.19h-24.88z"/>
+        </g>
+      </svg>
+
+      <div class="season-info">
+        <p>SPRING / SUMMER 2026</p>
+        <p>Coming Soon</p>
+      </div>
+
+      <div class="notify-section">
+        <p>Be notified when the Archive opens.</p>
+        
+        <form id="achiv-notify-form" class="notify-form">
+          <div class="input-row">
+            <label for="email" class="form-label">Email Address:</label>
+            <input type="email" id="email" name="email" class="input-field" required autocomplete="off">
+          </div>
+  
+          <button type="submit" class="btn-submit">[SUBMIT]</button>
+        </form>
+        
+        <p class="notify-footer">
+          Only Collection Announcements. <br>
+          <a href="privacy.html" style="color: var(--sys-color-text); text-decoration: underline; text-underline-offset: 4px;">Privacy Policy</a>.
+        </p>
+        <div id="form-message" class="message-box"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js?v=3"></script>
+</body>
+</html>

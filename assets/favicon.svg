@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <style>
+    .achiv-bg { fill: #000000; }
+    .achiv-logo { fill: #ffffff; }
+    
+    @media (prefers-color-scheme: dark) {
+      .achiv-bg { fill: #ffffff; }
+      .achiv-logo { fill: #000000; }
+    }
+  </style>
+  
+  <rect width="500" height="500" class="achiv-bg" rx="40" ry="40" />
+  
+  <g class="achiv-logo" transform="translate(44.7, 103.5)">
+    <path d="M281.77 290.92h-72.36l-16.86-51.81-16.92-52.39-22.28-71.39c-4.87-15.03-11.86-42.84-11.92-43.11l-1.92-7.68-2.03 7.65c-.08.27-7.47 28.09-12.36 43.15l-22.69 71.37-16.91 52.4-16.47 51.81H0L104.58 0h72.21l104.99 290.92ZM330.47 252.53c0-23.93 17.74-39.61 40.02-39.61s40.02 15.68 40.02 39.61-17.74 40.43-40.02 40.43-40.02-16.92-40.02-40.43"/>
+  </g>
+</svg>

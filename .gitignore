@@ -1,0 +1,6 @@
+# Private credentials — never commit
+config.php
+
+# macOS metadata
+.DS_Store
+assets/.DS_Store
